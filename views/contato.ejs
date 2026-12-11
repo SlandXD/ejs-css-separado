@@ -1,33 +1,16 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>Contato</title>
-  <link rel="stylesheet" href="/style.css">
-</head>
-<body>
+<%- include('partials/header', { titulo: 'Contato' }) %>
+<%- include('partials/navbar') %>
 
-  <nav>
-    <span class="logo">MeuSite</span>
-    <a href="/">Início</a>
-    <a href="/sobre">Sobre</a>
-    <a href="/projetos">Projetos</a>
-    <a href="/contato">Contato</a>
-  </nav>
+<main>
+  <h1>Contato</h1>
+  <p>Preencha o formulário abaixo para entrar em contato:</p>
 
-  <main>
-    <h1>Contato</h1>
-    <p>Preencha o formulário abaixo para entrar em contato:</p>
+  <form action="/contato" method="POST">
+    <input type="text" name="nome" placeholder="Seu nome" required>
+    <input type="email" name="email" placeholder="Seu e-mail" required>
+    <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</main>
 
-    <form>
-      <input type="text" placeholder="Seu nome">
-      <input type="email" placeholder="Seu e-mail">
-      <textarea placeholder="Sua mensagem"></textarea>
-      <button type="submit">Enviar</button>
-    </form>
-  </main>
-
-  <footer>MeuSite © 2026</footer>
-
-</body>
-</html>
+<%- include('partials/footer') %>
